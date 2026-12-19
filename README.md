@@ -22,6 +22,13 @@ Browser Gamepad API detection on macOS often fails or drops inputs with 2.4G ret
 
 ## Setup
 
+### Tested Environment
+* **Hardware:** MacBook Air (13-inch, M4, 2025) — 16 GB RAM
+* **OS:** macOS Golden Gate 27.3
+* **Browser:** Google Chrome `160.0.8195.44` (arm64)
+* **Emulator:** RomM `5.4.1` (EmulatorJS)
+
+
 ### 1. Install dependencies
 ```bash
 pip3 install hidapi pyobjc-framework-Quartz
